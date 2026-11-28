@@ -1,0 +1,19 @@
+[package]
+name = "advent_of_code_2026"
+version = "0.1.0"
+authors = ["Christopher Luu <nuudles@gmail.com>"]
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+regex = "1.13.2"
+lazy_static = "1.5.1"
+counter = "0.7.1"
+itertools = "0.15.0"
+pathfinding = "4.16.0"
+cached = "4.2.0"
+gcd = "2.3.0"
+mod_exp = "1.0.1"
+crossterm = "0.29.0"
+nalgebra = "0.35.0"
